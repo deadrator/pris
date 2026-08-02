@@ -1,0 +1,10 @@
+^D:\CODEC\BUILD\CMAKEFILES\4C2D9D17DF55A049CADB69EF68726E58\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/codec -BD:/codec/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/codec/build/bnrl.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

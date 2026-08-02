@@ -1,8 +1,0 @@
-.freebuff/
-build/
-*.o
-*.obj
-*.exe
-*.wav
-*.flac
-*.csv

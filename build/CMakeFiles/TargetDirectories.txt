@@ -1,0 +1,4 @@
+D:/codec/build/CMakeFiles/bnrl_core.dir
+D:/codec/build/CMakeFiles/bnrl_tool.dir
+D:/codec/build/CMakeFiles/ALL_BUILD.dir
+D:/codec/build/CMakeFiles/ZERO_CHECK.dir
